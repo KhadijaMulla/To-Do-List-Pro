@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>To Do List Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>✨ To Do List Pro</h2>
+    <p class="subtitle">Your Smart Task Manager</p>
+
+    <!-- Stats -->
+    <div class="stats">
+        <span id="total">0 Total</span>
+        <span id="pending">0 Pending</span>
+        <span id="completed">0 Completed</span>
+    </div>
+
+    <!-- Input -->
+    <div class="input-box">
+        <input type="text" id="taskInput" placeholder="What's on your mind?">
+
+        <select id="priority">
+            <option>Low</option>
+            <option>Medium</option>
+            <option>High</option>
+        </select>
+
+        <input type="date" id="date">
+
+        <button onclick="addTask()">+ Add</button>
+    </div>
+
+    <!-- Progress -->
+    <div class="progress-box">
+        <div class="progress-bar" id="progress"></div>
+    </div>
+
+    <!-- Filter -->
+    <div class="filters">
+        <button onclick="filterTasks('all')">All</button>
+        <button onclick="filterTasks('pending')">Pending</button>
+        <button onclick="filterTasks('completed')">Completed</button>
+    </div>
+
+    <!-- Task List -->
+    <ul id="taskList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
